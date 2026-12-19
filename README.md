@@ -191,7 +191,7 @@ flowchart LR
 
 <p align="center">
   Need an automation for your team's workflow? Let's build it together. 🚀<br />
-  <sub>عندك شغل يدوي متكرر؟ خلّينا نأتمته سوا.</sub>
+  <sub dir="rtl">عندك شغل يدوي متكرر؟ خلّينا نأتمته سوا</sub>
 </p>
 
 <p align="center">
